@@ -1,0 +1,41 @@
+package com.example.quiz15.constants;
+
+public class constantsMessage {
+
+	// final:表示此變數的值部會再變更,使用再資料驗證後面的message字串內容必須是常數
+	// static:可以直接透過類別名稱constantsMessage.ACCOUNT_ERROR來取值("Account Error")
+	public final static String ACCOUNT_ERROR = "Account Error";
+
+	public final static String NAME_ERROR="Name Error";
+	
+	public final static String PHONE_FORMAT_ERROR="Phone Format Error";
+	
+	public final static String EMAIL_ERROR="Email Error";
+	
+	public final static String AGE_ERROR="Age Error";
+	
+	public final static String PASSWORD_ERROR="Password Error";
+	
+	public final static String NOT_NULL="Not Null ";
+	
+	public final static String QUIZ_NAME_ERROR="Name Error";
+	
+	public final static String QUIZ_DESCRIPTION_ERROR="Description Error";
+	
+	public final static String QUIZ_STRT_DATE_ERROR="Quiz Start_Date Error";
+	
+	public final static String QUIZ_END_DATE_ERROR="Quiz End_Date Error";
+	
+	public final static String QUIZ_ID_ERROR="Quiz Id Error";
+	
+	public final static String QUESTION_ID_ERROR="Question Id Error";
+	
+	public final static String QUESTION_ERROR="Question Error";
+	
+	public final static String QUESTION_VO_ERROR="Question Vo Error";
+	
+	public final static String QUESTION_TYPE_ERROR="Question Type Error";
+	
+	
+	
+}
